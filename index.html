@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Interactive Web Page</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>My Interactive Web Page</h1>
+  </header>
+
+  <!-- Section 1: Form -->
+  <section id="form-section">
+    <h2>Sign Up Form</h2>
+    <form id="signup-form">
+      <label for="username">Username:</label>
+      <input type="text" id="username" name="username">
+
+      <label for="email">Email:</label>
+      <input type="text" id="email" name="email">
+
+      <label for="password">Password:</label>
+      <input type="password" id="password" name="password">
+
+      <button type="submit">Submit</button>
+    </form>
+    <p id="form-message"></p>
+  </section>
+
+  <!-- Section 2: Interactive Counter -->
+  <section id="counter-section">
+    <h2>Click Counter</h2>
+    <p>Button clicked: <span id="counter">0</span> times</p>
+    <button id="counter-btn">Click Me!</button>
+  </section>
+
+  <!-- Section 3: Theme Toggle -->
+  <section id="theme-section">
+    <h2>Theme Switcher</h2>
+    <button id="theme-toggle">Toggle Dark Mode</button>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
